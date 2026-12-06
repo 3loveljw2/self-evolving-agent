@@ -7,7 +7,7 @@ import typer
 from rich.console import Console
 
 from sea import __version__
-from sea.config import Config, LEVELS
+from sea.config import LEVELS, Config
 from sea.memory import store
 
 app = typer.Typer(help="self-evolving-agent memory CLI — local-first Markdown memory.")

@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from datetime import datetime
 
-from sea.config import Config, LEVELS
+from sea.config import LEVELS, Config
 from sea.memory.layering import classify
 
 
