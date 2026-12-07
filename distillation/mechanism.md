@@ -61,3 +61,61 @@ AI 使用过程中每次任务都会遇到新问题（渲染出错、路径失�
 ## 产出（交付了什么）
 ## 待办（还没做完的）
 ```
+
+---
+
+# Experience-Distillation Mechanism, in Detail (English Version)
+
+> The engine of self-evolution: every batch of tasks upgrades the system's skills one notch.
+
+## 1. Why distillation
+
+Every task hits new problems (rendering errors, dead paths, difficulty drift, tool traps). Left scattered, the same pits get stepped in again; dumped together, it all gets messier.
+
+**Distillation = refining scattered experience into reusable methodology that flows back into the skills themselves.**
+
+## 2. The closed loop
+
+```
+Task completed
+    │
+    ├─ ① task record appended:
+    │     [Task] what was done / [Problem] what was hit
+    │     [Correct path] how it was solved / [Wrong path] which pit was stepped in
+    ▼
+Archive accumulates (1 entry per task)
+    │
+    ├─ ② at N entries, distillation triggers:
+    │     read all → extract common patterns → classify
+    │     (operational → SOP / quality → review checklist / tooling → environment docs)
+    ▼
+Distillation products
+    │
+    ├─ ③ merged into methodology: skill version +1 (V1.0 → V1.1); old version archived (rollback possible)
+    ▼
+Skills updated → ④ next task uses the distilled version → new experience keeps accumulating
+```
+
+## 3. Three principles
+
+1. **Append-only**: the archive is a running log — add, never delete
+2. **Correct/wrong pairs**: recording only the right way isn't enough — the wrong path is the key to prevention
+3. **Route by nature**: operational → SOP, quality → review standards, tooling → environment docs — never pile into one file
+
+## 4. Effect
+
+- Each round, skills get "stronger": stricter review, fewer pits, faster delivery
+- After 10 rounds, what accumulates is **real pit-stepping experience**, not theory — the deepest moat
+- For individual users: the AI understands your habits, preferences, and recurring problems better and better
+
+## 5. Task-record template
+
+```markdown
+# Task-YYYYMMDD-#N-brief.md
+## Task (what was done)
+## Problem encountered
+## Correct path (how solved)
+## Wrong path (which pit, for prevention)
+## Deliverables
+## To-do (leftovers for next time)
+```
