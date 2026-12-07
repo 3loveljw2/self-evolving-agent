@@ -30,3 +30,38 @@
 - 新决策 → 追加到"已完成的决策"
 - 待办完成 → 标记或移除
 - 过期信息 → 标注"已过时"或移除（防 AI 重复执行旧想法）
+
+---
+
+# Long-Term Memory Template · English Version
+
+> Purpose: the system remembers "what's in progress" — projects, decisions, to-dos. Loaded by the AI every conversation, continuously updated.
+
+## 1. Current projects
+
+### Project: [name]
+- Status: [in progress / paused / completed]
+- Goal: [one sentence]
+- Key decisions: [record decisions made]
+- Next step: [what's due soonest]
+
+## 2. Completed decisions (append-only, never overwritten)
+
+- [date]: [decision] (one-line context)
+
+## 3. To-do list (dynamic)
+
+- [ ] [item] ([priority]) — [note]
+- [ ] ...
+
+## 4. Long-term facts
+
+- [stable facts about you: identity / relationships / goals / assets]
+- [record facts only, never speculation]
+
+## 5. Update rules
+
+- Project status changes → update the matching entry
+- New decision → append to "completed decisions"
+- To-do done → mark or remove
+- Outdated info → label "outdated" or remove (stops the AI re-running old ideas)
