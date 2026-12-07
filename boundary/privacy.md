@@ -27,3 +27,35 @@
 1. 发现异常操作 → 立即撤回授权/撤销 Token
 2. 检查数据分级（是否有敏感信息误入库）
 3. 清理 + 重建（系统可回滚）
+
+---
+
+# Privacy & Data Hygiene (English Version)
+
+> The system's data-boundary design — the more it knows about you, the more rules it must keep.
+
+## 1. Data classification
+
+| Level | Examples | Handling |
+|---|---|---|
+| 🟢 Neutral | Projects / methods / preferences / decisions | Recordable, reusable |
+| 🟡 Sensitive | Personal近况 / relationship details / finances | Recorded, never shared |
+| 🔴 Top secret | Health / privacy / intergenerational info | Never stored (AI touches it only when you volunteer it) |
+
+## 2. Data-hygiene standards
+
+1. Sensitive never enters the store — mentioned in conversation, forgotten, never persisted
+2. Neutral business data recorded normally (this is the raw material of the system getting smarter)
+3. Third-party personal info (friends/family): zero mention by default; expanded only when the user brings it up
+
+## 3. Framework commitments
+
+- The framework contains no user data — all templates are blank
+- The information you fill in lives only in your own storage
+- Framework updates never read your data
+
+## 4. Leak response
+
+1. Spot anomalous operations → revoke authorization / tokens immediately
+2. Check data classification (did sensitive info wrongly enter the store?)
+3. Clean up + rebuild (the system can roll back)
