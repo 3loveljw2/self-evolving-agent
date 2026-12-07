@@ -47,3 +47,19 @@ sea version              # 版本号
 - `sea distill`：扫描 task-log → 聚类 → 蒸馏草稿（产出需人工确认才写入 kb）
 - `sea skill update`：蒸馏结果合并进技能文件
 - `guard` 边界守护模块（脱敏/隐私过滤）
+
+---
+
+# Spec 001 · sea CLI (English Version)
+
+**Goal**: a minimal, runnable local CLI proving the memory model works.
+
+**Commands**: `init` (generate structure) · `add` (auto-classify entry into scratch/logs/kb) · `status` (tier stats) · `read` (read by date) · `distill` (cluster logs → kb, threshold `min_group=3`) · `guard` (scan taboo words, three boundary categories).
+
+**Design decisions**:
+- Local-first, memory-as-files: no server, no accounts — the file system is the database
+- Minimal dependencies: typer + rich only
+- Content-type inference with `--level` override; L3 writes require confirmation
+- Taboo-word scan covers privacy/sovereignty/sycophancy boundaries
+
+**Test standard**: 10/10 passing; every command has at least one test.
