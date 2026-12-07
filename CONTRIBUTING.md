@@ -1,6 +1,6 @@
 # Contributing to self-evolving-agent
 
-感谢你对"越用越懂你的记忆系统"感兴趣！这个项目由一个 16 岁学生用 AI 协作构建，所有反馈都是它进化的原料。
+感谢你对"越用越懂你的记忆系统"感兴趣！这个项目从一个学生的真实日常使用里长出来，所有反馈都是它进化的原料。
 
 ## 你可以怎么参与
 
@@ -45,3 +45,21 @@ uv run pytest      # 跑测试（10 个用例）
 - `sea distill`：经验蒸馏命令（核心模块，本地留存）
 - `sea skill`：技能管理
 - 欢迎在 Issue 区讨论优先级！
+
+---
+
+# Contributing (English Version)
+
+The `sea` CLI is the framework's minimal executable core: 10/10 tests passing. Feature-complete core (`distill`/`guard`) is retained under an IP strategy and released later.
+
+Ways to contribute:
+
+1. **Try the templates**: use them in your own agent and report what breaks
+2. **Run the tests**: `pytest tests/ -v` — all 10 must pass
+3. **Issues**: bugs in the CLI and unclear template instructions are the most valuable reports
+
+## Boundary for contributors
+
+- The framework ships no user data — don't add any
+- Keep the boundary-layer principles (privacy/sovereignty/anti-sycophancy/rollback) intact in any change
+- Documents CC BY 4.0; code MIT
