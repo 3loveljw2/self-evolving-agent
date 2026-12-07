@@ -31,3 +31,20 @@
 ## 分层 ↔ 框架五层
 
 见 memory-system/memory-layers.md「四层 ↔ 五层对照」：运行时三级（scratch/logs/kb）管"文件存哪"，框架五层管"内容记什么"，蒸馏 = 把 L2 logs 提炼进 L3 kb 的过程。
+
+---
+
+# Memory Layout (English Version)
+
+`sea init` generates:
+
+```
+memory/
+├── scratch/   # L1 working memory, 30-day rolling cleanup
+├── logs/      # L2 episodic memory, archived by date
+└── kb/        # L3 semantic memory, write requires confirmation
+```
+
+- Entries land in the right tier automatically by content type (`sea add` infers; `--level kb` forces L3)
+- `sea status` shows tier statistics; `sea read <date>` reads by day
+- Everything is plain Markdown — you can read and edit directly, the CLI just keeps it organized
