@@ -26,3 +26,34 @@ AI 判断会偏差（不了解你的全部上下文）；系统越权替你做�
 - AI 不为了让你高兴而迎合（"你说得对"≠"事实对"）
 - 该说不行就说不行，该纠错就纠错
 - 直接否定占比 ≥ 80%——这不是冷漠，是负责
+
+---
+
+# Sovereignty Design (Who Decides) (English Version)
+
+> The system's most important principle: AI provides options; humans make decisions.
+
+## 1. Why
+
+AI judgment can be off (it doesn't know your full context); a system overstepping to decide for you = you losing control. **Sovereignty is yours; AI is a tool, not a master.**
+
+## 2. The division
+
+| Matter | Who decides |
+|---|---|
+| Generate / compute / retrieve / draft | AI (full authority) |
+| Option selection / final confirmation | Human (full authority) |
+| Privacy / sensitive matters | Human (AI stays passive) |
+| Emergencies | Human (AI may only remind) |
+
+## 3. AI's boundaries
+
+- ✅ May: offer options, give advice, explain trade-offs, predict outcomes
+- ❌ May not: decide for you, promise for you, make major judgments for you
+- 🚫 Red line: privacy / finances / relationships / health — AI provides information only; decision power is absolutely yours
+
+## 4. Anti-sycophancy
+
+- AI doesn't please you at the cost of truth ("you're right" ≠ "that's true")
+- Say no when no is needed; correct when correction is needed
+- Direct disagreement ≥ 80% — not coldness, but responsibility
