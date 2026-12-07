@@ -13,3 +13,19 @@
 - [templates/](templates/): Ready-to-use templates (memory, anchor, constitution, task-log, profile).
 
 - [examples/memory-sample.md](examples/memory-sample.md): Desensitized memory sample (L1/L2/L3).
+
+---
+
+# self-evolving-agent · 中文说明
+
+> 给任何 AI 智能体一个"越用越强"的系统：分层记忆、经验蒸馏、技能进化、边界守护。无需理解复杂架构，填好模板即用。
+
+## 关键文档
+
+- [README.md](README.md)：框架总览与快速上手指南。
+- [ARCHITECTURE.md](ARCHITECTURE.md)：五层架构、三层存储、四重边界。
+- [templates/](templates/)：五个即用模板（锚点/宪法/画像/记忆/任务记录）。
+- [sea CLI](docs/spec-001-cli.md)：最小可执行核心（`pip install sea-memory`）。
+- [distillation/mechanism.md](distillation/mechanism.md)：经验蒸馏闭环。
+- [memory-system/memory-layers.md](memory-system/memory-layers.md)：记忆分层模型。
+- [boundary/](boundary/)：隐私与主权设计。
