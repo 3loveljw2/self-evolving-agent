@@ -95,3 +95,17 @@ rollback（回滚）    → 系统可回退（改坏了能还原）
 ```
 
 **一句话**：系统层是"前台"，知识库是"硬盘"，笔记是"便签"，技能层是"进化引擎"，边界层是"防火墙"。
+
+---
+
+# Five Layers (English Version)
+
+| Layer | Content | Updates | Loaded when |
+|---|---|---|---|
+| System | Soul / profile / long-term memory | Auto | Every conversation |
+| Knowledge base | Anchor / constitution / methodology / skills | Version iteration | Every conversation (anchor) + on demand |
+| Notes | To-dos / logs / daily records | Append | On demand |
+| Skills | Task records / experience archive → distillation | Append | On demand |
+| Boundary | Privacy / sovereignty / rollback | Rule updates | Every read/write |
+
+Design principles: single source of truth (one fact, one authoritative version); load-on-demand (never flood the context); append-don't-overwrite; mature-and-consolidate (notes → knowledge base); outdated-and-archive.
