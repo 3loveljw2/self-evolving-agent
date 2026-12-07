@@ -42,3 +42,36 @@
     ↓
 检查通过才算收尾
 ```
+
+---
+
+# Data Flow (English Version)
+
+## Per-conversation flow
+
+```
+conversation start
+    │
+    ├─ AI reads anchor.md (restores context in one file)
+    ├─ loads constitution layer (rules)
+    ├─ loads profile (who you are)
+    ├─ loads long-term memory (what's in progress)
+    └─ checks task archive (last task status)
+         │
+         ▼
+    task execution → task log appended (one entry)
+         │
+         ▼
+    at N entries → distillation trigger
+         │
+         ▼
+    extract patterns → classify → route (SOP / review checklist / environment docs)
+         │
+         ▼
+    skill version +1 → next conversation loads the distilled version
+```
+
+## Two engines
+
+- **Distillation engine**: raw logs → patterns → skills
+- **Boundary engine**: every read/write passes privacy/sovereignty/anti-sycophancy checks
