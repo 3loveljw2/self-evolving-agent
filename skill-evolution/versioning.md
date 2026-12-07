@@ -35,3 +35,40 @@
 - **重大变更先备份**（改前先确认旧版可恢复）
 - **一次改一处，验证一处**（别一次改一堆然后一起炸）
 - **改坏不硬扛**：立即回滚，回滚后总结经验
+
+---
+
+# Version Management & Rollback (English Version)
+
+> Rollback-ability is the bottom line of trust: only when a bad change can be restored do you dare iterate boldly.
+
+## 1. Version-number rules
+
+- Format: Vmajor.minor (V1.0 → V1.1 revision → V2.0 major change)
+- Version numbers appear in: file titles, distillation reports, the anchor's version-history area
+- Citation rule: indexes/references carry "title + location" only, never version numbers (retrieval takes the latest) — avoids broken references
+
+## 2. Archiving
+
+| State | Location | Notes |
+|---|---|---|
+| Current authoritative | In place | What the system loads |
+| Old versions | Archive/recycle area | Out of the index; manually recoverable |
+| Abandoned experiments | Recycle area | Cleaned periodically by the user |
+
+## 3. Rollback flow
+
+1. Spot an anomaly / bad change → identify the problem version
+2. Recover the old version from archive (or `git checkout` a historical commit)
+3. Restore as authoritative → verify
+4. Record the rollback reason (experience archive)
+
+## 4. Git pairing (recommended)
+
+If system files are git-managed: every edit = one commit (clear message); rollback = `git revert` / `git checkout`; branches = experiment without breaking the stable version.
+
+## 5. Iron rules
+
+- **Back up before major changes** (confirm the old version is recoverable before changing)
+- **One change at a time, verify one at a time** (don't change a pile and explode together)
+- **Don't tough it out when broken**: roll back immediately, then summarize the lesson
