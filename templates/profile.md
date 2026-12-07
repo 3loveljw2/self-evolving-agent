@@ -37,3 +37,45 @@
 ## 六、历史更新记录
 
 - [日期]：新增 [条目]（画像随使用成长）
+
+---
+
+# User-Profile Template · English Version
+
+> Purpose: the key to the AI "knowing you better with use" — a continuously updated profile file.
+> How to fill: start from your real situation; keep supplementing as you use it. All information lives only in your own system.
+
+## 1. Basics
+
+- Name / how to address you: [how to call you]
+- Identity: [student / profession / role]
+- Location: [city]
+- One-sentence self-description: [your core trait]
+
+## 2. Domain & level
+
+- Main domain: [what you study / work / create]
+- Current level: [beginner / intermediate / expert — honest assessment]
+- Goal: [what you want to achieve soon]
+
+## 3. Learning/working style (key)
+
+- Peak mode: [under what conditions you're most efficient]
+- Sticking points: [where you often get stuck (e.g., starting / sustaining / reviewing)]
+- Effective motivation: [what drives you (deadline / feature hooks / positive feedback)]
+
+## 4. Preferences & taboos
+
+- Preferred style: [e.g., result-oriented / direct / tables first]
+- Dislikes: [e.g., repeated confirmation / verbosity / fabrication]
+- Taboo topics: [what AI shouldn't touch proactively]
+
+## 5. AI-interaction preferences (update with use)
+
+- Failure-feedback style: [direct path / options]
+- Teaching preference: [zero-baseline assumption / feature-first / three-layer progression]
+- Decision style: [options for major decisions, autonomy for small ones]
+
+## 6. Update history
+
+- [Date]: added [entry] (the profile grows with use)
