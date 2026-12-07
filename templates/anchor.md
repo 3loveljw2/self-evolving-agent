@@ -48,3 +48,56 @@
 - 任务完成后自动执行：写任务记录 → 经验沉淀 → 全库检查 → 记忆同步
 - 重要决策先给选项，用户确认后执行
 - 引用文件只写标题不写版本号（取最新版）
+
+---
+
+# Anchor Template (System Entry) · English Version
+
+> Purpose: at every conversation start, the AI reads this file first to restore context. This is the system's "key."
+> How to fill: replace [bracketed] content; keep everything else.
+
+## 0. Header
+
+| Item | Value |
+|---|---|
+| Title | [Your system name] · Recovery Anchor |
+| Version | V1.0 |
+| Date | [creation date] |
+| Nature | The entry point of the whole system. Regardless of platform memory availability, context can be restored from this file alone |
+| Priority | Highest. At every conversation start, locate this file first |
+
+## 1. Who you are (one sentence)
+
+[Your name/identity/role in one sentence, e.g.: a Grade-11 student, physics-chemistry-biology track, building a learning system with AI]
+
+## 2. System keys (critical IDs)
+
+| Item | Value |
+|---|---|
+| Knowledge base | [knowledge-base ID or path] |
+| Memory space | [folder path] |
+| Task archive | [where task records live] |
+| Recycle bin | [where outdated files go] |
+
+## 3. Recovery flow (run at every conversation start)
+
+1. Locate this file (search the title or browse the memory space)
+2. Load the constitution layer (rules of conduct)
+3. Load the user profile (who you are)
+4. Load long-term memory (what's in progress)
+5. Check the task archive (last task's status)
+6. Begin responding
+
+## 4. Status snapshot (update after every upgrade)
+
+| Item | Value |
+|---|---|
+| Distillation round | Round [N] |
+| Skill versions | [skill name vN] |
+| Pending | [what's in progress] |
+
+## 5. Collaboration iron lines (condensed)
+
+- After every task completes, automatically: write task record → settle experience → full-library check → memory sync
+- Important decisions: options first, execute after user confirmation
+- Cite files by title only, never by version number (always take the latest)
