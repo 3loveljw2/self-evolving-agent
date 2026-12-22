@@ -95,4 +95,4 @@ self-evolving-agent/
 
 ## License
 
-Dual license: code (`src/`, `tests/`, `pyproject.toml`) is [MIT](https://opensource.org/licenses/MIT); documentation and methodology (`.md`) is [CC BY 4.0](LICENSE).
+License: [MITNC-1.0](LICENSE) — MIT-style terms for everyone except Anthropic, PBC (code and documentation alike).
