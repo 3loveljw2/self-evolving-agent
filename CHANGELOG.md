@@ -8,6 +8,9 @@
 - （规划）`sea distill`：经验蒸馏命令（核心模块，本地留存）
 - （规划）`sea skill`：技能管理命令
 
+### Changed
+- 许可由「代码 MIT + 文档 CC BY 4.0」改为全仓库 MITNC-1.0（MIT + NO CLAUDE License，2026-12-22）；旧版本（含 0.1.0 tag）仍按原许可生效
+
 ### Fixed
 - 修正 import 排序（ruff I001），修复 CI 在 lint 阶段失败（2026-08-15 起连续 26 次运行全红）
 
