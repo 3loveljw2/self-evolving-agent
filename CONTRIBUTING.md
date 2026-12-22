@@ -35,10 +35,9 @@ uv run pytest      # 跑测试（10 个用例）
 - 中文/英文注释均可，变量名用英文
 - 最小依赖原则：优先标准库
 
-## 双轨许可
+## 许可
 
-- 代码（`src/`、`tests/`）：MIT
-- 文档（`.md`）：CC BY 4.0
+全仓库采用 MITNC-1.0（MIT + NO CLAUDE License）：代码与文档同一许可——MIT 式条款，唯独排除 Anthropic, PBC 及其关联方。
 
 ## 待做方向（Roadmap）
 
@@ -62,4 +61,4 @@ Ways to contribute:
 
 - The framework ships no user data — don't add any
 - Keep the boundary-layer principles (privacy/sovereignty/anti-sycophancy/rollback) intact in any change
-- Documents CC BY 4.0; code MIT
+- All content (code and docs) is MITNC-1.0
