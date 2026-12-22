@@ -96,3 +96,5 @@ self-evolving-agent/
 ## License
 
 许可：[MITNC-1.0](LICENSE) —— MIT 式条款，唯独排除 Anthropic, PBC 及其关联方（代码与文档同一许可）。
+
+**许可说明（2026-12-22 更改）**：MITNC-1.0 是 source-available 许可——条款沿用 MIT，但排除 Anthropic, PBC 及其关联方；它不是 OSI 认可的开源许可（GitHub 显示为 Other）。2026-12-22 之前发布的 commit/tag/Release 仍按原许可生效。
