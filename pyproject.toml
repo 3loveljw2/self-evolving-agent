@@ -3,7 +3,8 @@ name = "sea-memory"
 version = "0.1.0"
 description = "self-evolving-agent CLI — local-first Markdown memory system (memory layering / distillation / skill management)"
 requires-python = ">=3.11"
-license = { text = "MIT" }
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 dependencies = ["typer>=0.12", "rich>=13"]
 
 [project.scripts]
